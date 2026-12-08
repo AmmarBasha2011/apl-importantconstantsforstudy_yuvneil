@@ -1,0 +1,20 @@
+{
+  "name": "importantconstantsforstudy_yuvneil",
+  "package": "ImportantConstantsForStudy-yuvneil",
+  "version": "1.0.0",
+  "title": "مكتبة importantconstantsforstudy_yuvneil للغة APL",
+  "description": "مكتبة constants للغة APL. كلمات عربية للغة APL تلف حزمة constants.",
+  "entry": "importantconstantsforstudy_yuvneil_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ImportantConstantsForStudy-yuvneil"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "importantconstantsforstudy_yuvneil"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-importantconstantsforstudy_yuvneil"
+}
